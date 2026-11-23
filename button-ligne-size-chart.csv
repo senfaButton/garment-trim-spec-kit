@@ -1,0 +1,26 @@
+﻿ligne (L),diameter_mm,diameter_inch,note
+14,8.89,0.35,common shirt placket / cuff
+16,10.16,0.40,common shirt cuff / blouse
+18,11.43,0.45,common shirt placket / polo
+20,12.70,0.50,common dress / polo
+22,13.97,0.55,
+24,15.24,0.60,common dress / waistband
+26,16.51,0.65,
+28,17.81,0.70,common blazer front
+30,19.05,0.75,
+32,20.32,0.80,common jacket / coat inner
+34,21.59,0.85,
+36,22.86,0.90,common overcoat front
+38,24.13,0.95,
+40,25.40,1.00,1 inch exactly / overcoat front
+44,27.94,1.10,
+45,28.58,1.13,common statement coat button
+48,30.48,1.20,
+54,34.29,1.35,decorative / back belt
+60,38.10,1.50,statement piece
+64,40.64,1.60,
+80,50.80,2.00,large decorative
+# Conversion rule: 1 ligne = 0.635 mm; 40 L = 1 inch = 25.4 mm
+# mm_to_ligne = mm / 0.635 ; ligne_to_mm = L * 0.635
+# Always state BOTH units (L + mm) in trim cards and RFQs to avoid the classic 18-mm-vs-18L misread.
+# Source: public industry standard (ligne unit). Chart maintained by https://senfamfg.com/guides/button-size-chart
