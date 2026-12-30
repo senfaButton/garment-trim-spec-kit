@@ -1,0 +1,15 @@
+﻿gauge,tooth_width_mm_nominal,tape_width_mm_approx,common_use,typical_material
+#2,2,20,lingerie / lightweight dresses,nylon coil
+#3,3,25,dresses / skirts / light blouses,nylon coil / metal
+#4,4,28,light jackets / trousers,nylon coil / molded
+#5,5,32,jackets / trousers / hoodies / bags,nylon coil / metal / molded
+#7,7,38,heavy jackets / workwear / outerwear,metal / molded
+#8,8,40,denim / heavy outerwear / bags,metal / molded
+#10,10,45,workwear / luggage / industrial,metal / molded
+#12,12,50,heavy luggage / technical bags,molded
+# Gauge = nominal tooth width in mm when the zipper is closed (e.g. #5 is about 5 mm).
+# The number is NOMINAL: tape width, tooth profile and slider vary by manufacturer.
+# Always specify gauge + tape width + slider type + ends + length on the trim card.
+# tape_width_mm_approx is a planning guide, not a tolerance — confirm on the counter sample.
+# Typical uses are guides only — confirm against your garment's end-use and test requirements.
+# Chart maintained by https://senfamfg.com/ — garment trims, Shenzhen, China.

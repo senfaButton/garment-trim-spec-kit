@@ -1,26 +1,43 @@
-ligne (L),diameter_mm,diameter_inch,note
+﻿ligne (L),diameter_mm,diameter_inch,common_use
+12,7.62,0.30,childrenswear / small shirt button
+13,8.26,0.33,childrenswear / light blouse
 14,8.89,0.35,common shirt placket / cuff
+15,9.53,0.38,shirt cuff / light blouse
 16,10.16,0.40,common shirt cuff / blouse
+17,10.80,0.43,shirt placket / polo
 18,11.43,0.45,common shirt placket / polo
+19,12.07,0.48,polo / light dress
 20,12.70,0.50,common dress / polo
-22,13.97,0.55,
+21,13.34,0.53,dress / skirt
+22,13.97,0.55,dress / shirt dress
+23,14.61,0.58,skirt / light jacket
 24,15.24,0.60,common dress / waistband
-26,16.51,0.65,
-28,17.81,0.70,common blazer front
-30,19.05,0.75,
+25,15.88,0.63,skirt / blazer
+26,16.51,0.65,blazer / dress
+27,17.15,0.68,blazer / light coat
+28,17.78,0.70,common blazer front
+29,18.42,0.73,blazer / coat
+30,19.05,0.75,coat / jacket
 32,20.32,0.80,common jacket / coat inner
-34,21.59,0.85,
+34,21.59,0.85,coat / workwear
 36,22.86,0.90,common overcoat front
-38,24.13,0.95,
+38,24.13,0.95,overcoat / decorative
 40,25.40,1.00,1 inch exactly / overcoat front
-44,27.94,1.10,
+42,26.67,1.05,overcoat / decorative
+44,27.94,1.10,decorative / statement
 45,28.58,1.13,common statement coat button
-48,30.48,1.20,
+48,30.48,1.20,decorative / back belt
+50,31.75,1.25,decorative / back belt
 54,34.29,1.35,decorative / back belt
 60,38.10,1.50,statement piece
-64,40.64,1.60,
+64,40.64,1.60,large decorative
+70,44.45,1.75,large decorative
 80,50.80,2.00,large decorative
+90,57.15,2.25,oversized decorative
+100,63.50,2.50,oversized decorative / display
 # Conversion rule: 1 ligne = 0.635 mm; 40 L = 1 inch = 25.4 mm
 # mm_to_ligne = mm / 0.635 ; ligne_to_mm = L * 0.635
+# Values are rounded to 2 decimals (0.01 mm / 0.01 in). 40 L is exactly 25.40 mm.
 # Always state BOTH units (L + mm) in trim cards and RFQs to avoid the classic 18-mm-vs-18L misread.
+# "common_use" is a practical guide only — confirm against your counter sample and tech pack.
 # Source: public industry standard (ligne unit). Chart maintained by https://senfamfg.com/guides/button-size-chart
